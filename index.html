@@ -72,7 +72,7 @@
     .hero {
       min-height:100vh; display:flex; flex-direction:column;
       justify-content:center; align-items:center;
-      padding:8rem 3rem 5rem; text-align:center;
+      padding:8rem 3rem 9rem; text-align:center;
       position:relative; z-index:1;
     }
     .hero-eyebrow {
@@ -112,6 +112,18 @@
       display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;
       opacity:0; animation:fadeUp 0.8s ease 0.9s forwards;
     }
+    .hero-proof {
+      display:flex; gap:1.2rem; justify-content:center; align-items:flex-start; flex-wrap:wrap;
+      margin-top:3.5rem; width:100%;
+      opacity:0; animation:fadeUp 0.8s ease 1s forwards;
+    }
+    .hero-proof a { display:block; width:min(100%, 340px); }
+    .hero-proof img {
+      width:100%; height:auto; display:block;
+      border-radius:14px; border:1px solid rgba(0,212,255,0.18);
+      transition:all 0.35s ease;
+    }
+    .hero-proof a:hover img { border-color:rgba(0,212,255,0.5); box-shadow:0 0 40px rgba(0,212,255,0.18); transform:translateY(-3px); }
     .btn-primary {
       font-family:'Pretendard Variable',sans-serif; font-weight:700;
       font-size:0.82rem; letter-spacing:0.05em;
@@ -300,7 +312,7 @@
     }
     @media(max-width:560px) {
       .nav-links .nav-btn:not(.active) { display:none; }
-      .hero { padding:7rem 1.5rem 5rem; }
+      .hero { padding:7rem 1.5rem 7rem; }
       .hero-sub-title { display:none; }
       .hero-scroll { display:none; }
       .hero-bottom { justify-content:flex-end; }
@@ -339,6 +351,10 @@
     <div class="hero-cta">
       <a href="https://open.kakao.com/o/sV7ELEZi" target="_blank" class="btn-primary">콘서트 티켓팅 문의 →</a>
       <a href="https://open.kakao.com/o/sCBjlx0i" target="_blank" class="btn-secondary">스포츠 티켓팅 문의 →</a>
+    </div>
+    <div class="hero-proof">
+      <a href="https://res.cloudinary.com/pp4gwhlv/image/upload/success_1_concert.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/pp4gwhlv/image/upload/success_1_concert.png" alt="레볼루션 대리티켓팅 성공 내역 - 콘서트·팬미팅·뮤지컬" /></a>
+      <a href="https://res.cloudinary.com/pp4gwhlv/image/upload/success_2_sports_tall.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/pp4gwhlv/image/upload/success_2_sports_tall.png" alt="레볼루션 대리티켓팅 성공 내역 - 스포츠" /></a>
     </div>
     <div class="hero-bottom">
       <div class="hero-scroll"><div class="scroll-line"></div>Scroll to explore</div>
